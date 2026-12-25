@@ -1,0 +1,29 @@
+# Local configs & secrets (keep config.example.json tracked)
+config.json
+*.local.json
+.env
+.env.*
+
+# Runtime state, credentials, and audit logs
+data/
+oauth-store.json
+pairing.json
+audit.jsonl
+cron-jobs.json
+*.token
+*.secret
+*.key
+*.pem
+
+# Local test sandboxes, temp files, and logs
+sandbox-test/
+tmp/
+*.log
+
+# Dependencies & OS / editor junk
+node_modules/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo

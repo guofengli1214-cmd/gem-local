@@ -1,0 +1,38 @@
+{
+  "name": "gem-local",
+  "version": "1.0.0",
+  "description": "Minimal zero-dependency cross-platform remote MCP server (OAuth 2.1 + PKCE) for Gemini Web Custom Connected Apps.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "gemini",
+    "oauth2",
+    "pkce",
+    "zero-dependency",
+    "remote-mcp",
+    "nodejs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guofengli1214-cmd/gem-local.git"
+  },
+  "homepage": "https://github.com/guofengli1214-cmd/gem-local#readme",
+  "bugs": {
+    "url": "https://github.com/guofengli1214-cmd/gem-local/issues"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "gem-local": "./bin/gem-local.mjs"
+  },
+  "scripts": {
+    "start": "node bin/gem-local.mjs start",
+    "pair": "node bin/gem-local.mjs pair",
+    "init-client": "node bin/gem-local.mjs init-client",
+    "revoke-all": "node bin/gem-local.mjs revoke-all",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,94 @@
+{
+  "public_url": "",
+  "mcp_host": "127.0.0.1",
+  "mcp_port": 8787,
+  "admin_host": "127.0.0.1",
+  "admin_port": 8788,
+  "strict_ports": false,
+  "approval_enabled": false,
+  "approval_timeout_sec": 60,
+  "bash": {
+    "shell": "auto",
+    "foreground_timeout_ms": 20000,
+    "max_output_bytes": 65536
+  },
+  "allowed_roots": [],
+  "oauth": {
+    "allowed_redirect_uris": [
+      "https://vertexaisearch.cloud.google.com/oauth-redirect",
+      "https://oauth-redirect.googleusercontent.com/*",
+      "https://oauth-redirect-sandbox.googleusercontent.com/*",
+      "https://oauth-redirect-test.googleusercontent.com/*",
+      "https://gemini.google.com/*"
+    ],
+    "access_token_ttl_sec": 1800,
+    "refresh_token_ttl_sec": 2592000,
+    "dcr_enabled": true,
+    "max_clients": 20
+  },
+  "trust_rules": {
+    "paused": false,
+    "write_edit_dirs": [],
+    "readonly_commands": {
+      "enabled": false,
+      "commands": [
+        "ls",
+        "dir",
+        "cat",
+        "type",
+        "head",
+        "tail",
+        "wc",
+        "grep",
+        "rg",
+        "findstr",
+        "pwd",
+        "whoami",
+        "uname",
+        "stat",
+        "tree",
+        "find",
+        "git status",
+        "git diff",
+        "git log",
+        "git branch"
+      ]
+    },
+    "command_prefixes": []
+  },
+  "supervisor": {
+    "restart_delay_ms": 1000,
+    "max_restart_delay_ms": 30000,
+    "stable_reset_ms": 60000,
+    "health_interval_ms": 15000,
+    "health_failure_threshold": 3
+  },
+  "tunnel": {
+    "enabled": false,
+    "type": "none",
+    "https_port": null,
+    "health_url": "",
+    "check_interval_ms": 30000,
+    "failure_threshold": 3,
+    "recover_command": ""
+  },
+  "browser": {
+    "default_profile": "browseros-neo",
+    "profiles": {
+      "browseros-neo": {
+        "protocol": "auto",
+        "mcp_url": "",
+        "cdp_url": "",
+        "launch_command": "",
+        "launch_args": []
+      },
+      "ego-lite": {
+        "protocol": "auto",
+        "cdp_url": "",
+        "mcp_url": "",
+        "launch_command": "ego-browser",
+        "launch_args": []
+      }
+    }
+  }
+}
